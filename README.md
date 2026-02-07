@@ -20,9 +20,9 @@ A Laravel application that fetches user data from the JSONPlaceholder API, store
 - MySQL 5.7+
 - Node.js (optional)
 
-### ২. ক্লোন এবং সেটআপ
+### 2. Clone and setup
 ```bash
-git clone https://github.com/shamimrpi/laravel-data-system.git
+git clone https://github.com/shamimrpi/api-data-fetching
 cd laravel-data-system
 composer install
 cp .env.example .env
