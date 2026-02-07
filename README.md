@@ -27,3 +27,34 @@ cd laravel-data-system
 composer install
 cp .env.example .env
 php artisan key:generate
+php artisan migrate
+```
+
+## Large Data Fetching, Storage & Optimization
+
+✅ External data is fetched from the JSONPlaceholder API using a dedicated ApiService.
+
+✅ Data fetching is executed via an Artisan command to avoid request timeouts.
+
+✅ API calls are wrapped in retry and exception handling with graceful fallbacks.
+
+✅ Data is processed and stored using a StorageService with:
+
+✅ Database transactions for consistency
+
+✅ updateOrCreate / upsert logic to prevent duplicates
+
+✅ Frequently queried columns are indexed to improve performance.
+
+✅ Pagination is used in the UI to efficiently display large datasets.
+
+✅ Challenges & Solutions
+
+### Challenge: Handling API failures and unstable network conditions
+### Solution: Implemented try-catch blocks, logging, retry logic, and fallback sample data.
+
+### Challenge: Preventing duplicate records during repeated fetch operations
+### Solution: Used a unique API identifier and upsert-based storage.
+
+### Challenge: Managing large datasets without performance issues
+### Solution: Background processing via Artisan commands, batch operations, and database indexing.
