@@ -23,11 +23,12 @@ A Laravel application that fetches user data from the JSONPlaceholder API, store
 ### 2. Clone and setup
 ```bash
 git clone https://github.com/shamimrpi/api-data-fetching
-cd laravel-data-system
+cd api-data-fetching
 composer install
 cp .env.example .env
 php artisan key:generate
 php artisan migrate
+php artisan serve
 ```
 
 ## Large Data Fetching, Storage & Optimization
@@ -48,13 +49,16 @@ php artisan migrate
 
 ✅ Pagination is used in the UI to efficiently display large datasets.
 
-✅ Challenges & Solutions
+### Challenges & Solutions
 
 ✅ Challenge: Handling API failures and unstable network conditions
+
 ✅ Solution: Implemented try-catch blocks, retry logic, and fallback sample data.
 
 ✅ Challenge: Preventing duplicate records during repeated fetch operations
+
 ✅ Solution: Used a unique API identifier and upsert-based storage.
 
 ✅ Challenge: Managing large datasets without performance issues
+
 ✅ Solution: Background processing via Artisan commands, batch operations, and database indexing.
