@@ -50,11 +50,11 @@ php artisan migrate
 
 ✅ Challenges & Solutions
 
-### Challenge: Handling API failures and unstable network conditions
-### Solution: Implemented try-catch blocks, logging, retry logic, and fallback sample data.
+✅ Challenge: Handling API failures and unstable network conditions
+✅ Solution: Implemented try-catch blocks, retry logic, and fallback sample data.
 
-### Challenge: Preventing duplicate records during repeated fetch operations
-### Solution: Used a unique API identifier and upsert-based storage.
+✅ Challenge: Preventing duplicate records during repeated fetch operations
+✅ Solution: Used a unique API identifier and upsert-based storage.
 
-### Challenge: Managing large datasets without performance issues
-### Solution: Background processing via Artisan commands, batch operations, and database indexing.
+✅ Challenge: Managing large datasets without performance issues
+✅ Solution: Background processing via Artisan commands, batch operations, and database indexing.
